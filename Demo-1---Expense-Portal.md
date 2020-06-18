@@ -17,7 +17,7 @@ Each parameter can be static value or dynamic by binding to global state.
 
 This is an example to show how to bind action function to component event. Most components have one or more event interfaces provided to be triggered in the entire lifecycle. It needs to be bind to an action function. 
 
-Action function is the only place where developers need to write code to describe the logic to update global state.
+Action function is the only place where developers need to write code to describe the logic to update global state and/or CRUD data objects.
 
 ![ui-editor-event-action](https://user-images.githubusercontent.com/3359858/84963246-b3331b80-b0bd-11ea-80ca-b260f9b9ce55.gif)
 
@@ -31,9 +31,17 @@ Developers need to write the code in any support languages to describe the logic
 
 ## Model Editor
 
+The first thing to build application in Flint is to define the data models as all the design pattern of UI and workflows are model-driven. An UML like editor is provided to define the schema of data models.
+ 
 ![model-editor](https://user-images.githubusercontent.com/3359858/84963236-ab737700-b0bd-11ea-9f0c-e804857ec8df.gif)
 
 ## Source Code Generation
+
+All the work in Flint will finally generate corresponding well structured source code. 
+
+* The UI code is based on React/Redux with a node-proxy on backend to visit external endpoints.
+* The process code includes the workflow definitions and executor function of each step.
+* Model code is the spec of kubernetes CRD definition.
 
 ![code-generation](https://user-images.githubusercontent.com/3359858/84963224-a0b8e200-b0bd-11ea-94ec-2d969766ff91.gif)
 
