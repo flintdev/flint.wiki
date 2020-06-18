@@ -14,6 +14,11 @@ The properties and interfaces of each component are defined by 3rd-party compone
 Each parameter can be static value or dynamic by binding to global state.
 
 ### Bind action function to the component event
+
+This is an example to show how to bind action function to component event. Most components have one or more event interfaces provided to be triggered in the entire lifecycle. It needs to be bind to an action function. 
+
+Action function is the only place where developers need to write code to describe the logic to update global state.
+
 ![ui-editor-event-action](https://user-images.githubusercontent.com/3359858/84963246-b3331b80-b0bd-11ea-80ca-b260f9b9ce55.gif)
 
 ## Process Editor
