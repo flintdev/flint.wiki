@@ -27,6 +27,8 @@ Flint supports all kinds of DAG workflows including parallel steps and break poi
 
 ![process-editor](https://user-images.githubusercontent.com/3359858/84963241-af06fe00-b0bd-11ea-91e0-ff22615cfa59.gif)
 
+Developers need to write the code in any support languages to describe the logic of each step and update flow data which is a global variable of each workflow job to pass values across multiple steps.
+
 ## Model Editor
 
 ![model-editor](https://user-images.githubusercontent.com/3359858/84963236-ab737700-b0bd-11ea-9f0c-e804857ec8df.gif)
