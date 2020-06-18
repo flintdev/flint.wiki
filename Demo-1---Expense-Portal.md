@@ -3,7 +3,15 @@ This is a simple demonstration to show how flint works to generate application.
 ## UI Editor
 
 ### Drag and drop components in UI Editor
+
+Flint provides a graphic editor for developers to build dynamic web UI just by dragging and dropping components. 
+The component library is built and published via the provided plugin framework SDK.
+
 ![ui-editor-add-component](https://user-images.githubusercontent.com/3359858/84963185-87b03100-b0bd-11ea-82fe-1922cd2f0b2d.gif)
+
+The properties and interfaces of each component are defined by 3rd-party component developer. Here is an example to show how the parameters of Button component are defined in yaml format. https://github.com/flintdev/material-widgets/blob/master/src/control/Button/config.yaml
+
+Each parameter can be static value or dynamic by binding to global state.
 
 ### Bind action function to the component event
 ![ui-editor-event-action](https://user-images.githubusercontent.com/3359858/84963246-b3331b80-b0bd-11ea-80ca-b260f9b9ce55.gif)
