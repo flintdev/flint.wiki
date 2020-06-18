@@ -23,6 +23,8 @@ Action function is the only place where developers need to write code to describ
 
 ## Process Editor
 
+Flint supports all kinds of DAG workflows including parallel steps and break points with manual steps. Each workflow job is triggered by CRUD events of data objects. The trigger condition is defined in the first step of each workflow.
+
 ![process-editor](https://user-images.githubusercontent.com/3359858/84963241-af06fe00-b0bd-11ea-91e0-ff22615cfa59.gif)
 
 ## Model Editor
